@@ -1,0 +1,6 @@
+@ApiAssingmet_HostAddress = http://localhost:5226
+
+GET {{ApiAssingmet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
